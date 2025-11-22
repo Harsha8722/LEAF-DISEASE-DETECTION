@@ -1,0 +1,17 @@
+Disease,Remedy
+Pepper__bell___Bacterial_spot,Apply copper-based fungicide. Remove infected leaves.
+Pepper__bell___healthy,No remedy needed. Maintain good growing conditions.
+Potato___Early_blight,Use fungicides containing chlorothalonil. Rotate crops.
+Potato___Late_blight,Remove infected plants. Apply fungicides with copper sulfate.
+Potato___healthy,No remedy needed. Maintain good soil health.
+Tomato_Bacterial_spot,Apply copper-based fungicide. Remove affected leaves.
+Tomato_Early_blight,Use fungicides containing chlorothalonil. Practice crop rotation.
+Tomato_Late_blight,Remove infected plants. Apply fungicides with copper sulfate.
+Tomato_Leaf_Mold,Ensure good air circulation. Apply fungicides like chlorothalonil.
+Tomato_Septoria_leaf_spot,Remove infected leaves. Use fungicides containing chlorothalonil.
+Tomato_Spider_mites_Two_spotted_spider_mite,Use insecticidal soap or neem oil. Introduce beneficial predators.
+Tomato__Target_Spot,Apply fungicides with chlorothalonil. Remove affected leaves.
+Tomato__Tomato_YellowLeaf__Curl_Virus,Remove infected plants. Control whiteflies to prevent spread.
+Tomato__Tomato_mosaic_virus,Remove and destroy infected plants. Disinfect tools regularly.
+Tomato_healthy,No remedy needed. Maintain proper watering and fertilization.
+Unknown,Unable to classify. Consult an expert.
